@@ -98,13 +98,11 @@
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/master/media/dog/white_run_8fps.gif" width="52" alt="Running Pixel Dog" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/master/media/dog/white_walk_8fps.gif" width="52" alt="Walking Pixel Dog" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/master/media/dog/white_idle_8fps.gif" width="52" alt="Idle Pixel Dog" />
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/master/media/dog/white_lie_8fps.gif" width="52" alt="Sleeping Pixel Dog" />
+  <a href="https://github.com/tonybaloney/vscode-pets" target="_blank" rel="noreferrer" title="Pixel art sprites from vscode-pets by tonybaloney">
+    <img src="./white_dog.gif" alt="Pixel Dog Companion" width="100%" />
+  </a>
+  <br />
+  <sub>Sprites adapted from <a href="https://github.com/tonybaloney/vscode-pets" target="_blank" rel="noreferrer">vscode-pets</a></sub>
 </div>
 
 <!--
