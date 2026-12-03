@@ -1,6 +1,6 @@
 <div align="center">
 
-# Dácil Santana Ortega
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header&text=Hi%2C%20I'm%20D%C3%A1cil&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" alt="Header Banner" />
 
 **Final-Year Computer Engineering Student — Universidad de Las Palmas de Gran Canaria (ULPGC)**  
 *Software Architecture · Mobile & Full-Stack Development · Quality Assurance & DevOps*
