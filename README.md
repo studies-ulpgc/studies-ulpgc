@@ -98,13 +98,13 @@
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/main/media/cat/black_idle_8fps.gif" width="48" alt="Pixel Cat" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/refs/heads/main/media/dog/akita_idle_8fps.gif" width="48" alt="Pixel Dog" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/main/media/fox/red_idle_8fps.gif" width="48" alt="Pixel Fox" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/main/media/chicken/white_idle_8fps.gif" width="48" alt="Pixel Bird" />
+  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/master/media/dog/white_run_8fps.gif" width="52" alt="Running Pixel Dog" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/master/media/dog/white_walk_8fps.gif" width="52" alt="Walking Pixel Dog" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/master/media/dog/white_idle_8fps.gif" width="52" alt="Idle Pixel Dog" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/master/media/dog/white_lie_8fps.gif" width="52" alt="Sleeping Pixel Dog" />
 </div>
 
 <!--
