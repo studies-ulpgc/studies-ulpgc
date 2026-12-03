@@ -6,6 +6,7 @@
 *Software Architecture · Mobile & Full-Stack Development · Quality Assurance & DevOps*
 
 [![GitHub](https://img.shields.io/badge/GitHub-studies--ulpgc-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/studies-ulpgc)
+<!-- [![GitLab](https://img.shields.io/badge/GitLab-YOUR_GITLAB_USER-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/YOUR_GITLAB_USER) -->
 [![Location](https://img.shields.io/badge/Location-Gran_Canaria%2C_Spain-0284c7?style=flat-square)](https://www.ulpgc.es/)
 [![Status](https://img.shields.io/badge/Graduating-2026-2ea44f?style=flat-square)]()
 
@@ -71,12 +72,13 @@
   <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=githubactions" width="42" alt="GitHub Actions" title="GitHub Actions" /></a>
   <a href="https://www.jenkins.io/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=jenkins" width="42" alt="Jenkins" title="Jenkins" /></a>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=docker" width="42" alt="Docker" title="Docker" /></a>
-  <a href="https://www.sonarsource.com/products/sonarqube/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=sonarqube" width="42" alt="SonarQube" title="SonarQube" /></a>
+  <a href="https://www.sonarsource.com/products/sonarqube/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sonarqube/sonarqube-original.svg" width="42" alt="SonarQube" title="SonarQube" /></a>
   <a href="https://www.kernel.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=linux" width="42" alt="Linux" title="Linux" /></a>
 </p>
 
 ---
 
+<!--
 ### Featured Repositories
 
 | Project | Domain & Architecture | Core Technologies | Highlights |
@@ -85,12 +87,25 @@
 | [**Billar 3D Interactivo**](https://github.com/studies-ulpgc/IG_S11) | Real-Time 3D Physics Simulation | JavaScript, Three.js, Ammo.js (Bullet), Tween.js, Web Audio API | Rigid-body collision manifolds, raycast trajectory prediction, procedural canvas textures & synthesized audio, and 3-tier AI opponent. |
 
 ---
+-->
 
 ### Engineering Principles
 
 - **Clean Architecture & Modularity:** Strict separation of concerns (UI, Domain, Data) and small, single-responsibility modules.
 - **Automated Quality Gates:** Unit/integration testing paired with coverage tracking (JaCoCo) and static analysis (SonarQube) before merge.
 - **Reproducible Environments:** Containerized workflows with Docker and automated build/test pipelines via GitHub Actions, Jenkins, and Fastlane.
+
+---
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/main/media/cat/black_idle_8fps.gif" width="48" alt="Pixel Cat" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/refs/heads/main/media/dog/akita_idle_8fps.gif" width="48" alt="Pixel Dog" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/main/media/fox/red_idle_8fps.gif" width="48" alt="Pixel Fox" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/tonybaloney/vscode-pets/main/media/chicken/white_idle_8fps.gif" width="48" alt="Pixel Bird" />
+</div>
 
 <!--
 **studies-ulpgc/studies-ulpgc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
