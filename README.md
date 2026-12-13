@@ -30,6 +30,16 @@
 
 ---
 
+### Engineering Principles
+
+- **Clean Architecture & Modularity:** Strict separation of concerns (UI, Domain, Data) and small, single-responsibility modules.
+- **Automated Quality Gates:** Unit/integration testing paired with coverage tracking (JaCoCo) and static analysis (SonarQube) before merge.
+- **Reproducible Environments:** Containerized workflows with Docker and automated build/test pipelines via GitHub Actions, Jenkins, and Fastlane.
+
+---
+
+<div align="center">
+
 ### Technical Stack
 
 #### Frontend & Mobile
@@ -76,6 +86,12 @@
   <a href="https://www.kernel.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=linux" width="42" alt="Linux" title="Linux" /></a>
 </p>
 
+<br />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=studies-ulpgc&layout=compact&hide_border=true&bg_color=00000000&title_color=0284c7&text_color=7f8c8d" alt="Top Languages" />
+
+</div>
+
 ---
 
 <!--
@@ -89,13 +105,6 @@
 ---
 -->
 
-### Engineering Principles
-
-- **Clean Architecture & Modularity:** Strict separation of concerns (UI, Domain, Data) and small, single-responsibility modules.
-- **Automated Quality Gates:** Unit/integration testing paired with coverage tracking (JaCoCo) and static analysis (SonarQube) before merge.
-- **Reproducible Environments:** Containerized workflows with Docker and automated build/test pipelines via GitHub Actions, Jenkins, and Fastlane.
-
----
 
 <div align="center">
   <a href="https://github.com/tonybaloney/vscode-pets" target="_blank" rel="noreferrer" title="Pixel art sprites from vscode-pets by tonybaloney">
