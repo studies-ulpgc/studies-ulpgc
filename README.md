@@ -6,9 +6,9 @@
 *Software Architecture · Mobile & Full-Stack Development · Quality Assurance & DevOps*
 
 [![GitHub](https://img.shields.io/badge/GitHub-studies--ulpgc-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/studies-ulpgc)
-<!-- [![GitLab](https://img.shields.io/badge/GitLab-YOUR_GITLAB_USER-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/YOUR_GITLAB_USER) -->
 [![Location](https://img.shields.io/badge/Location-Gran_Canaria%2C_Spain-0284c7?style=flat-square)](https://www.ulpgc.es/)
 [![Status](https://img.shields.io/badge/Graduating-2026-2ea44f?style=flat-square)]()
+<!-- [![GitLab](https://img.shields.io/badge/GitLab-YOUR_GITLAB_USER-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/YOUR_GITLAB_USER) -->
 
 <br />
 
@@ -38,9 +38,9 @@
 
 ---
 
-<div align="center">
-
 ### Technical Stack
+
+<div align="center">
 
 #### Frontend & Mobile
 <p>
@@ -86,11 +86,8 @@
   <a href="https://www.kernel.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=linux" width="42" alt="Linux" title="Linux" /></a>
 </p>
 
-<br />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=studies-ulpgc&layout=compact&hide_border=true&bg_color=00000000&title_color=0284c7&text_color=7f8c8d" alt="Top Languages" />
-
-</div>
+#### Most Used Languages
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=studies-ulpgc&layout=compact&hide_title=true&hide_border=true&bg_color=00000000&text_color=7f8c8d" alt="Top Languages" />
 
 ---
 
